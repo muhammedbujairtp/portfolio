@@ -133,9 +133,9 @@ function App() {
                 </a>
               </li>
               <li>
-                <a href="tel:+9719778731084">
+                <a href="tel:+919778731084">
                   <span>Phone</span>
-                  <strong>+971 9778731084</strong>
+                  <strong>+91 9778731084</strong>
                 </a>
               </li>
               <li>
