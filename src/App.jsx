@@ -57,11 +57,12 @@ function App() {
           </p>
           <div className="hero-actions">
             <a className="btn btn-solid" href="#work">See my work</a>
+            <a className="btn btn-line" href="/Muhammed-Bujair-CV.pdf" target="_blank" rel="noreferrer">View my CV</a>
             <a className="btn btn-line" href="#contact">Get in touch</a>
           </div>
         </section>
 
-                <section className="section light about" id="about">
+        <section className="section light about" id="about">
           <h2>About me</h2>
           <div className="about-wrap">
             <img className="about-photo" src="/photo.jpg" alt="Muhammed Bujair TP" />
@@ -118,7 +119,7 @@ function App() {
           </div>
         </section>
 
-                               <section className="section light contact-section" id="contact">
+        <section className="section light contact-section" id="contact">
           <div className="contact">
             <div className="contact-intro">
               <h2>Let&rsquo;s work together</h2>
